@@ -12,7 +12,7 @@ Ik heb de Lighthouse test uitgevoerd op de welbekende website Pinterest, om te c
 
 Hier zijn een paar van de audits die pinterest met succes heeft behaald:
 
-* <details><summary> **Knoppen hebben een toegankelijke naam** </summary> Dit houdt in dat de knoppen duidelijk zijn gelabeld, wat de bruikbaarheid verbeterd</details>
+* <details><summary>**Knoppen hebben een toegankelijke naam**</summary> Dit houdt in dat de knoppen duidelijk zijn gelabeld, wat de bruikbaarheid verbeterd</details>
 * 
 
 
