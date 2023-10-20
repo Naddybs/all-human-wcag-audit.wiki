@@ -10,3 +10,10 @@ Ik heb de Lighthouse test uitgevoerd op de welbekende website Pinterest, om te c
 
 <img width="1440" alt="Schermafbeelding 2023-10-20 om 01 51 01" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/50a53c97-db8a-4614-b758-02e9853dfbd7">
 
+Hier zijn een paar van de audits die pinterest met succes heeft behaald:
+
+* <details><summary>**Knoppen hebben een toegankelijke naam**</summary> Dit houdt in dat de knoppen duidelijk zijn gelabeld, wat de bruikbaarheid verbeterd</details>
+* 
+
+
+
