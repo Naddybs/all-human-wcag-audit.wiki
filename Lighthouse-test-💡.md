@@ -6,7 +6,7 @@ Lighthouse is een handige tool die als een extensie in Google Chrome beschikbaar
 
 ## Lighthouse testen 🧐
 
-Ik heb de Lighthouse test uitgevoerd op de welbekende website Pinterest, om te controleren hoe toegankelijk deze is. Ik was verrast met het resultaat, Pinterest scoort 100% op toegankelijkheid. De website functioneert dus goed voor mensen met verschillende behoeften.
+Ik heb de Lighthouse test uitgevoerd op de welbekende website <a href="https://nl.pinterest.com/#top">Pinterest</a>, om te controleren hoe toegankelijk deze is. Ik was verrast met het resultaat, Pinterest scoort 100% op toegankelijkheid. De website functioneert dus goed voor mensen met verschillende behoeften.
 
 <img width="1440" alt="Schermafbeelding 2023-10-20 om 01 51 01" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/50a53c97-db8a-4614-b758-02e9853dfbd7">
 
