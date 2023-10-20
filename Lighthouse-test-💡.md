@@ -12,8 +12,10 @@ Ik heb de Lighthouse test uitgevoerd op de welbekende website Pinterest, om te c
 
 Hier zijn een paar van de audits die pinterest met succes heeft behaald:
 
-* <details><summary>**Knoppen hebben een toegankelijke naam**</summary> Dit houdt in dat de knoppen duidelijk zijn gelabeld, wat de bruikbaarheid verbeterd</details>
-* 
+* <details><summary>Knoppen hebben een toegankelijke naam</summary> Dit houdt in dat de knoppen duidelijk zijn gelabeld, wat de bruikbaarheid verbeterd</details>
+* <details><summary>Afbeeldingselementen hebben ALT attributen</summary> Dit is belangrijk voor mensen met visuele beperkingen, omdat het als beschrijvende tekst voor afbeeldingen dient.</details
+* <details><summary>Achter- en voorgrondkleuren hebben voldoende contrastverhouding</summary> Dit maakt tekst en inhoud leesbaar voor mensen met visuele beperkingen.
+* <details><summary>Document heeft een title element</summary> Dit element geeft een duidelijke en beschrijvende titel voor de pagina, wat de navigatie en begrip verbetert.</details>
 
 
 
