@@ -20,4 +20,15 @@ En als je met het toetsenbord werkt, kun je gemakkelijk op interactieve elemente
 
 Kortom, de Funda website is makkelijk te gebruiken met het toetsenbord, wat bijdraagt aan een betere toegankelijkheid voor alle gebruikers.
 
+### Screenreader test
+
+Een screenreader is een speciale software die wordt gebruikt door mensen met visuele beperkingen. Het leest de tekst op een computer- of telefoonscherm voor en vertaalt deze naar spraak zodat gebruikers kunnen begrijpen wat er op het scherm staat. Een screenreader is belangrijk voor de toegankelijkheid omdat het mensen met visuele beperkingen helpt om websites te gebruiken. Zonder een screenreader kunnen ze de inhoud van een website niet begrijpen of bijvoorbeeld knoppen niet vinden.
+
+ARIA (Accessible Rich Internet Applications) is een hulpmiddel om websites toegankelijker te maken voor mensen met beperkingen. ARIA-labels zijn speciale kenmerken die je aan elementen op een website kunt toevoegen om extra informatie te geven aan schermlezers. Bijvoorbeeld, als een gewoon HTML-element niet genoeg informatie bevat voor een schermlezer om te begrijpen wat het doet, kun je ARIA-labels toevoegen om dit duidelijk te maken.
+
+
+ARIA labels zijn speciale instructies die je aan elementen op een website kunt toevoegen. Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbeeld, als er een knop is met de tekst "klik-hier", kun je een aria-label toevoegen om te zeggen; "dit is een knop om te klikken'. Dit helpt de gebruikers van de screenreader om te begrijpen wat de knop doet.
+
+
+
 
