@@ -35,6 +35,7 @@ Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbe
 4. Maak alle inhoud toegankelijk voor de screenreader, zorg ervoor dat screenreaders toegang hebben tot alle inhoud op je website. Verberg dus geen delen van de site voor screenreaders, tenzij dat echt nodig is. Als je iets wil verbergen, gebruik dan "aria-hidden" om dit aan te geven.
 
 Om te testen hoe de Funda website werkt met een screenreader heb ik VoiceOver gebruikt. Ik heb met de screenreader de website verkend en geluisterd naar hoe de inhoud wordt voorgelezen. Hierbij heb ik gekeken naar hoe afbeeldingen en labels voor bedieningselementen worden beschreven en of de volgorde van de informatie duidelijk is. Over het algemeen was het best duidelijk. Ik kon duidelijk zien welke knoppen er waren en wat hun titels waren.
+
 <img width="565" alt="Schermafbeelding 2023-11-08 om 20 48 54" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/f4508a8d-6729-4d48-acf1-0abe22041c17">
 <img width="613" alt="Schermafbeelding 2023-11-08 om 20 47 57" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/4c78e013-c443-438d-8bad-37b259b8e631">
 
@@ -50,7 +51,9 @@ Met de sneltoets "Option + Control + U" kun je een overzicht zien van de koppen,
 
 <img width="686" alt="Schermafbeelding 2023-11-08 om 20 45 20" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/c6ee75ce-503a-40cc-8901-d62425cb2e2e">
 
-Code
+**Het is belangrijk dat de code achter de website ook goed is, zodat de screenreader de informatie correct kan oplezen**
+
+Ik was nog een beetje in de war over de code. Ik was niet zeker of de alt-teksten goed waren gebruikt, ik zag alles groen gemarkeerd toen ik het specifiek opzocht.
 
 alt-teksten opgezocht met de command-F toets, uitkomst niet duidelijk
 <img width="1440" alt="Schermafbeelding 2023-11-08 om 19 52 44" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/5c7467fe-0ba7-4ac8-8cf0-b659532e6a82">
