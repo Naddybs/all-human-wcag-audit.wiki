@@ -68,7 +68,10 @@ Op een website wil je dingen kunnen aanklikken, zoals links en knoppen. Maar hoe
 
 Het is ook belangrijk dat als je met je muis over iets beweegt, je ziet dat het aanklikbaar is. Dat noemen we de "hover-state". Maar dit moet niet alleen voor muizen gelden, want mensen gebruiken ook touchscreens. Dus de aanknopingspunten moeten altijd duidelijk zijn, niet alleen als je er met je muis overheen gaat.
 
-Dit helpt iedereen om de website gemakkelijk te gebruiken, ongeacht welk apparaat ze gebruiken. Zo weet je altijd wat je kunt aanklikken op de website.
+<img width="616" alt="Schermafbeelding 2023-11-08 om 22 05 02" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/f15028a6-739c-41e8-a5a9-7ddcfa3967e0">
+
+
+**Dit helpt iedereen om de website gemakkelijk te gebruiken, ongeacht welk apparaat ze gebruiken. Zo weet je altijd wat je kunt aanklikken op de website.**
 
 **Koppen en Landmark-elementen voor een betere toegankelijkheid**
 
@@ -83,8 +86,10 @@ Koppen en landmark-elementen zijn als wegwijzers op een website. Ze zorgen voor 
 3. Het is beter om de role="application" te vermijden, tenzij je weet wat je doet. Deze rol schakelt de standaardnavigatie van hulpmiddelen uit, wat verwarrend kan zijn voor gebruikers. Het is belangrijk om te begrijpen hoe role attributen werken voordat je ze gebruikt.
 
 
+<img width="886" alt="Schermafbeelding 2023-11-08 om 22 02 06" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/176c1d2f-f573-4b04-b883-3809c6475be0">
 
 
+<img width="902" alt="Schermafbeelding 2023-11-08 om 21 59 15" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/87504531-9fd4-4920-b184-b3cb43c999f0">
 
 
 
