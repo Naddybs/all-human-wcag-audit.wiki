@@ -26,8 +26,27 @@ Een screenreader is een speciale software die wordt gebruikt door mensen met vis
 
 ARIA (Accessible Rich Internet Applications) is een hulpmiddel om websites toegankelijker te maken voor mensen met beperkingen. ARIA-labels zijn speciale kenmerken die je aan elementen op een website kunt toevoegen om extra informatie te geven aan schermlezers. Bijvoorbeeld, als een gewoon HTML-element niet genoeg informatie bevat voor een schermlezer om te begrijpen wat het doet, kun je ARIA-labels toevoegen om dit duidelijk te maken.
 
+Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbeeld, als er een knop is met de tekst "klik-hier", kun je een aria-label toevoegen om te zeggen; "dit is een knop om te klikken'. Dit helpt de gebruikers van de screenreader om te begrijpen wat de knop doet.
 
-ARIA labels zijn speciale instructies die je aan elementen op een website kunt toevoegen. Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbeeld, als er een knop is met de tekst "klik-hier", kun je een aria-label toevoegen om te zeggen; "dit is een knop om te klikken'. Dit helpt de gebruikers van de screenreader om te begrijpen wat de knop doet.
+**Belangrijke punten waar je op moet letten**
+1. Controleer afbeeldingen voor de juiste beschrijving(alt-teksten), zodat mensen met een screenreader begrijpen wat er op de afbeelding staat.
+2. Controleer of alle bedieningselementen een label hebben, zorg er dus voor dat alle knoppen en invoervelden op je website een label hebben, zodat mensen die gebruik maken van een screenreader weten wat ze doen.
+3. Zorg ervoor dat de informatie logisch is geordend, omdat screenreaders de pagina in de volgorde van het DOM(Document Object Model) lezen, moet je ervoor zorgen dat de informatie in de juiste volgorde staat.
+4. Maak alle inhoud toegankelijk voor de screenreader, zorg ervoor dat screenreaders toegang hebben tot alle inhoud op je website. Verberg dus geen delen van de site voor screenreaders, tenzij dat echt nodig is. Als je iets wil verbergen, gebruik dan "aria-hidden" om dit aan te geven.
+
+Om te testen hoe de Funda website werkt met een screenreader heb ik VoiceOver gebruikt. Ik heb met de screenreader de website verkend en geluisterd naar hoe de inhoud wordt voorgelezen. Hierbij heb ik gekeken naar hoe afbeeldingen en labels voor bedieningselementen worden beschreven en of de volgorde van de informatie duidelijk is. Over het algemeen was het best duidelijk. Ik kon duidelijk zien welke knoppen er waren en wat hun titels waren.
+<img width="565" alt="Schermafbeelding 2023-11-08 om 20 48 54" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/f4508a8d-6729-4d48-acf1-0abe22041c17">
+
+<img width="1258" alt="Schermafbeelding 2023-11-08 om 18 01 26" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/e6f80eb2-2165-4c15-a325-8ac93f3eecce">
+
+<img width="613" alt="Schermafbeelding 2023-11-08 om 20 47 57" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/4c78e013-c443-438d-8bad-37b259b8e631">
+
+_Tip die ik heb geleerd_
+
+Met de sneltoets "Option + Control + U" kun je een overzicht zien van de koppen, lijsten en andere belangrijke elementen op een webpagina. Dit is een handige functie die je helpt om snel te navigeren naar een specifiek onderdeel van de pagina, vooral als je een screenreader gebruikt. Dit maakt het dus gemakkelijker om naar het deel van de pagina te springen dat je wilt verkennen, zonder dat je alle inhoud één voor één hoeft door te lopen.
+
+
+<img width="686" alt="Schermafbeelding 2023-11-08 om 20 45 20" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/c6ee75ce-503a-40cc-8901-d62425cb2e2e">
 
 
 
