@@ -36,9 +36,11 @@ Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbe
 
 Om te testen hoe de Funda website werkt met een screenreader heb ik VoiceOver gebruikt. Ik heb met de screenreader de website verkend en geluisterd naar hoe de inhoud wordt voorgelezen. Hierbij heb ik gekeken naar hoe afbeeldingen en labels voor bedieningselementen worden beschreven en of de volgorde van de informatie duidelijk is. Over het algemeen was het best duidelijk. Ik kon duidelijk zien welke knoppen er waren en wat hun titels waren.
 <img width="565" alt="Schermafbeelding 2023-11-08 om 20 48 54" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/f4508a8d-6729-4d48-acf1-0abe22041c17">
-
-
 <img width="613" alt="Schermafbeelding 2023-11-08 om 20 47 57" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/4c78e013-c443-438d-8bad-37b259b8e631">
+
+Duidelijk gelabeld 
+<img width="948" alt="Schermafbeelding 2023-11-08 om 20 55 14" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/82a833ce-47b1-4c30-907f-1c785096339e">
+<img width="1440" alt="Schermafbeelding 2023-11-08 om 20 52 22" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/f63bb36b-8d68-473d-bcb4-44c1948e61ae">
 
 
 _Tip die ik heb geleerd_
@@ -47,6 +49,15 @@ Met de sneltoets "Option + Control + U" kun je een overzicht zien van de koppen,
 
 
 <img width="686" alt="Schermafbeelding 2023-11-08 om 20 45 20" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/c6ee75ce-503a-40cc-8901-d62425cb2e2e">
+
+Code
+
+alt-teksten opgezocht met de command-F toets, uitkomst niet duidelijk
+<img width="1440" alt="Schermafbeelding 2023-11-08 om 19 52 44" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/5c7467fe-0ba7-4ac8-8cf0-b659532e6a82">
+
+Aria labels opgezocht in code
+
+<img width="493" alt="Schermafbeelding 2023-11-08 om 20 59 59" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/dcb37f8e-80bc-49a3-98a2-8d139e3e5d3f">
 
 
 
