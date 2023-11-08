@@ -34,6 +34,9 @@ Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbe
 3. Zorg ervoor dat de informatie logisch is geordend, omdat screenreaders de pagina in de volgorde van het DOM(Document Object Model) lezen, moet je ervoor zorgen dat de informatie in de juiste volgorde staat.
 4. Maak alle inhoud toegankelijk voor de screenreader, zorg ervoor dat screenreaders toegang hebben tot alle inhoud op je website. Verberg dus geen delen van de site voor screenreaders, tenzij dat echt nodig is. Als je iets wil verbergen, gebruik dan "aria-hidden" om dit aan te geven.
 
+voorbeeld FUNDA:
+<img width="493" alt="Schermafbeelding 2023-11-08 om 20 59 59" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/dcb37f8e-80bc-49a3-98a2-8d139e3e5d3f">
+
 Om te testen hoe de Funda website werkt met een screenreader heb ik VoiceOver gebruikt. Ik heb met de screenreader de website verkend en geluisterd naar hoe de inhoud wordt voorgelezen. Hierbij heb ik gekeken naar hoe afbeeldingen en labels voor bedieningselementen worden beschreven en of de volgorde van de informatie duidelijk is. Over het algemeen was het best duidelijk. Ik kon duidelijk zien welke knoppen er waren en wat hun titels waren.
 
 <img width="565" alt="Schermafbeelding 2023-11-08 om 20 48 54" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/f4508a8d-6729-4d48-acf1-0abe22041c17">
@@ -58,9 +61,8 @@ Ik was nog een beetje in de war over de code. Ik was niet zeker of de alt-tekste
 alt-teksten opgezocht met de command-F toets, uitkomst niet duidelijk
 <img width="1440" alt="Schermafbeelding 2023-11-08 om 19 52 44" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/5c7467fe-0ba7-4ac8-8cf0-b659532e6a82">
 
-Aria labels opgezocht in code
 
-<img width="493" alt="Schermafbeelding 2023-11-08 om 20 59 59" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/dcb37f8e-80bc-49a3-98a2-8d139e3e5d3f">
+
 
 ### Interactive elements test
 
