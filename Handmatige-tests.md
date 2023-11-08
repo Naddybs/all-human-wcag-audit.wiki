@@ -92,7 +92,11 @@ Koppen en landmark-elementen zijn als wegwijzers op een website. Ze zorgen voor 
 <img width="902" alt="Schermafbeelding 2023-11-08 om 21 59 15" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/87504531-9fd4-4920-b184-b3cb43c999f0">
 
 
+Ik heb de toegankelijkheid van de website getest met een screenreader. Met behulp van de sneltoets "Option + Control + U" kon ik snel door de pagina navigeren en controleren of de koppen en landmarks correct waren ingesteld.
 
+Het was duidelijk dat de ontwikkelaars goed werk hebben geleverd. Ik kon gemakkelijk naar specifieke elementen springen, zoals de navigatie, dankzij de landmarks die waren toegevoegd. Bovendien merkte ik dat ze h2-koppen hadden gebruikt om belangrijke subinformatie aan te duiden. Dit maakte het voor mij met gebruik van een screenreader eenvoudig om de inhoud van de pagina te begrijpen en te navigeren.
+
+Al met al was de website goed toegankelijk en gebruiksvriendelijk voor mensen die afhankelijk zijn van hulpmiddelen voor toegankelijkheid. Het correct instellen van koppen en landmarks maakt een groot verschil voor de toegankelijkheid van een website.
 
 
 
