@@ -28,7 +28,7 @@ ARIA (Accessible Rich Internet Applications) is een hulpmiddel om websites toega
 
 Ze vertellen de screenreader hoe een element moet worden uitgesproken. Bijvoorbeeld, als er een knop is met de tekst "klik-hier", kun je een aria-label toevoegen om te zeggen; "dit is een knop om te klikken'. Dit helpt de gebruikers van de screenreader om te begrijpen wat de knop doet.
 
-**Belangrijke punten waar je op moet letten**
+**Belangrijke punten**
 1. Controleer afbeeldingen voor de juiste beschrijving(alt-teksten), zodat mensen met een screenreader begrijpen wat er op de afbeelding staat.
 2. Controleer of alle bedieningselementen een label hebben, zorg er dus voor dat alle knoppen en invoervelden op je website een label hebben, zodat mensen die gebruik maken van een screenreader weten wat ze doen.
 3. Zorg ervoor dat de informatie logisch is geordend, omdat screenreaders de pagina in de volgorde van het DOM(Document Object Model) lezen, moet je ervoor zorgen dat de informatie in de juiste volgorde staat.
@@ -61,6 +61,32 @@ alt-teksten opgezocht met de command-F toets, uitkomst niet duidelijk
 Aria labels opgezocht in code
 
 <img width="493" alt="Schermafbeelding 2023-11-08 om 20 59 59" src="https://github.com/Naddybs/all-human-wcag-audit/assets/144009698/dcb37f8e-80bc-49a3-98a2-8d139e3e5d3f">
+
+### Interactive elements test
+
+Op een website wil je dingen kunnen aanklikken, zoals links en knoppen. Maar hoe weet je wat je kunt aanklikken? Daarvoor zijn "aanknopingspunten" belangrijk. Dit zijn visuele hints die vertellen dat iets aanklikbaar is. Bijvoorbeeld, als je een link ziet, is het handig als die link onderstreept is, zodat je weet dat je erop kunt klikken.
+
+Het is ook belangrijk dat als je met je muis over iets beweegt, je ziet dat het aanklikbaar is. Dat noemen we de "hover-state". Maar dit moet niet alleen voor muizen gelden, want mensen gebruiken ook touchscreens. Dus de aanknopingspunten moeten altijd duidelijk zijn, niet alleen als je er met je muis overheen gaat.
+
+Dit helpt iedereen om de website gemakkelijk te gebruiken, ongeacht welk apparaat ze gebruiken. Zo weet je altijd wat je kunt aanklikken op de website.
+
+**Koppen en Landmark-elementen voor een betere toegankelijkheid**
+
+Koppen en landmark-elementen zijn als wegwijzers op een website. Ze zorgen voor een logische structuur en helpen mensen met hulpmiddelen zoals screenreaders om de pagina gemakkelijker te begrijpen en te navigeren.
+
+**Belangrijke punten:**
+
+1. Koppen (h1-h6) moeten op een logische manier worden gebruikt. Ze geven de hiërarchie van informatie weer. Het is belangrijk dat de visuele stijl van de koppen niet de enige gids is, omdat mensen met visuele beperkingen dit niet kunnen zien. 
+
+2. Landmark-elementen zorgen ervoor dat mensen specifieke delen van de pagina kunnen overslaan. Bijvoorbeeld, het hoofdgedeelte van de pagina (<main>) of het navigatiemenu (<nav>) zijn belangrijke delen. Deze elementen hebben speciale rollen die hulpmiddelen herkennen. Je kunt ook de ARIA-role-attribute gebruiken om aangepaste delen van de pagina aan te duiden, zoals een zoekfunctie.
+
+3. Het is beter om de role="application" te vermijden, tenzij je weet wat je doet. Deze rol schakelt de standaardnavigatie van hulpmiddelen uit, wat verwarrend kan zijn voor gebruikers. Het is belangrijk om te begrijpen hoe role attributen werken voordat je ze gebruikt.
+
+
+
+
+
+
 
 
 
